@@ -1,177 +1,160 @@
-# Nithin S
+## I'm Nithin S
 
-📍 Coimbatore, India
-📧 [Nithin123slm@gmail.com](mailto:Nithin123slm@gmail.com)
-📱 8754380904
+🎓 B.E. Computer Science (Artificial Intelligence & Machine Learning) Student at Sri Krishna College of Technology.
 
-🔗 LinkedIn: https://www.linkedin.com/in/nithin2022
-🔗 GitHub: https://github.com/NithinAstro32
+I'm passionate about building intelligent systems using Machine Learning, Generative AI, and Large Language Models (LLMs). I enjoy developing AI-driven applications, backend systems, and research-oriented solutions that solve real-world problems.
 
 ---
 
-## 🎯 Professional Summary
+## 🚀 Skills
 
-AI & Machine Learning Engineering student passionate about data-driven problem solving and intelligent systems. Skilled in Machine Learning, Deep Learning, NLP, Computer Vision, and Generative AI, with a strong interest in building impactful real-world applications and next-generation intelligent systems.
+### Programming Languages
+- Python
+- JavaScript
+- C++
 
----
+### AI & Machine Learning
+- Machine Learning
+- Deep Learning
+- Natural Language Processing (NLP)
+- Computer Vision
+- Generative AI
+- Large Language Models (LLMs)
+- Prompt Engineering
 
-## 💻 Technical Skills
+### Frameworks & Libraries
+- FastAPI
+- LangGraph
+- TensorFlow
+- Keras
+- Scikit-learn
+- OpenCV
+- MediaPipe
+- Pandas
+- NumPy
 
-### 👨‍💻 Programming Languages
+### Databases
+- MySQL
+- SQLite
 
-Python, JavaScript, C++
-
-### 🤖 AI & Machine Learning
-
-Machine Learning, Deep Learning, Computer Vision, NLP, Neural Networks, Generative AI
-
-### 📚 Libraries & Frameworks
-
-TensorFlow, Keras, Scikit-learn, OpenCV, MediaPipe, Pandas, NumPy
-
-### 🛠 Frameworks & Tools
-
-Spring Boot, React.js, Git, GitHub, Google Colab
-
-### 🗄 Databases
-
-MySQL, SQLite
-
-### 🌐 Web Technologies
-
-HTML, CSS, JavaScript, REST APIs
-
----
-
-## 🚀 Projects
-
-### 🔹 ML-Optimized Lattice Cryptography for Low-Latency Handovers in UAV-Enabled 6G Networks
-
-**Tech:** Python, Machine Learning, RLWE Cryptography, UAV Networks
-
-* Proposed a quantum-secure UAV communication framework using RLWE lattice cryptography.
-* Developed an ML-based Base Station prediction model for low-latency handovers.
-* Enhanced mobility management, scalability, and resilience against future quantum-enabled attacks.
+### Web & Tools
+- Spring Boot
+- React.js
+- REST APIs
+- Git
+- GitHub
 
 ---
 
-### 🔹 Customer Support Ticket System
+# 💼 Projects
 
-**Tech:** React.js, Spring Boot, MySQL, REST APIs
+## 🤖 Multi-Agent AI Orchestration System
 
-* Built a full-stack platform for complaint management and ticket escalation workflows.
-* Implemented authentication, RESTful APIs, and CRUD operations for structured issue tracking.
+Developed a modular Multi-Agent AI Orchestration System that dynamically routes complex queries to multiple AI agents for independent reasoning, structured debate, and jury-based final arbitration.
 
----
+### Features
 
-### 🔹 Smart Waste Classifier
+- Dynamic query routing
+- Parallel LLM reasoning
+- Agent-to-Agent debate
+- Jury-based decision making
+- Modular architecture
+- FastAPI backend
+- LangGraph workflow
+- Gemini & Groq integration
 
-**Tech:** TensorFlow/Keras, OpenCV, Python
+**Tech Stack**
 
-* Developed a CNN-based image classification model for automated waste segregation.
-* Classified organic, recyclable, and hazardous waste categories using deep learning techniques.
-
----
-
-### 🔹 Hand Gesture Mouse & Keyboard Controller
-
-**Tech:** MediaPipe, OpenCV, Python
-
-* Developed a real-time gesture recognition system for touchless computer interaction.
-* Enabled virtual mouse navigation and keyboard control using computer vision.
-
----
-
-### 🔹 Vehicle Detection for Traffic Management
-
-**Tech:** Python, OpenCV, Machine Learning
-
-* Developed a real-time vehicle detection and tracking pipeline for traffic analysis.
-* Supported congestion monitoring and intelligent traffic management.
+- Python
+- FastAPI
+- LangGraph
+- Gemini API
+- Groq API
 
 ---
 
-### 🔹 Text-to-Speech with Emotion Control Using AI
+## 🔐 ML-Optimized Lattice Cryptography for UAV-enabled 6G Networks
 
-**Tech:** Python, OpenAI APIs, NLP
+Designed a quantum-safe authentication framework using RLWE cryptography and Machine Learning for secure UAV communication.
 
-* Developed an AI-powered text-to-speech system with controllable emotional tones.
-* Generated realistic speech outputs for enhanced human-computer interaction.
+### Features
 
----
+- RLWE Cryptography
+- Autoencoder-based anomaly detection
+- Random Forest attack classification
+- Quantum-safe authentication
+- Secure UAV communication
 
-### 🔹 AR Navigation System
+**Tech Stack**
 
-**Tech:** Unity, ARCore, ARKit
-
-* Developed an augmented reality navigation application with real-time route guidance.
-* Integrated spatial mapping, marker tracking, and 3D directional overlays.
-
----
-
-## 💼 Internships
-
-### Python with AI Intern – Accent Techno Soft (Coimbatore)
-
-* Developed AI-powered Text-to-Speech systems using OpenAI APIs and NLP.
-* Built and tested Python-based AI applications for real-world use cases.
-
-### Web Development Intern – CodSoft (Remote)
-
-* Built responsive websites and landing pages using HTML, CSS, and JavaScript.
-* Improved UI/UX using Bootstrap and modern web design practices.
+- Python
+- Machine Learning
+- RLWE Cryptography
+- UAV Networks
 
 ---
 
-## 📄 Research Work
+## ♻️ Smart Waste Classifier
 
-### Quantum-Safe UAV Network Authentication with Cross-Domain Handover and Batch Authentication Using RLWE Cryptography
+Built a CNN-based image classification model for automatic waste segregation.
 
-**Conference Manuscript Prepared (2026)**
+### Features
 
-* Research focused on post-quantum cryptography, secure UAV authentication, cross-domain handovers, and batch authentication for UAV-enabled 6G networks.
+- Organic waste detection
+- Recyclable waste detection
+- Hazardous waste detection
+- 95%+ classification accuracy
 
----
+**Tech Stack**
 
-## 🎓 Education
-
-### Bachelor of Engineering – Computer Science (AI & Machine Learning)
-
-Sri Krishna College of Technology, Coimbatore
-CGPA: 7.55/10 | 2023 – 2027
-
-### Higher Secondary Certificate (CBSE)
-
-Mathematics, Physics, Chemistry, Computer Science
-Percentage: 66.5% | 2023
+- Python
+- TensorFlow
+- Keras
+- OpenCV
 
 ---
 
-## 📜 Certifications
+## 🎙️ AI Text-to-Speech with Emotion Control
 
-* Generative AI – Udemy
-* Fundamentals of Machine Learning – Microsoft
-* Cloud Computing – NPTEL
-* Soft Skill Development – NPTEL (Elite)
-* DSA Milestone Assessment – IamNeo
+Developed an AI-powered Text-to-Speech system capable of generating speech with controllable emotional tones.
 
----
+### Features
 
-## 🌍 Languages Known
+- Emotion-aware speech synthesis
+- OpenAI API integration
+- NLP preprocessing
 
-English | Tamil | Telugu
+**Tech Stack**
 
----
-
-## 🤝 Soft Skills
-
-Leadership • Problem Solving • Analytical Thinking • Team Collaboration • Adaptability • Communication • Time Management
+- Python
+- OpenAI API
+- NLP
 
 ---
 
-## 🏅 Activities & Achievements
+# 📄 Publication
 
-* Participated in Smart India Hackathon (SIH) 2025
-* Attended IoT using Python & Raspberry Pi Workshop – IIT Research Park, Chennai
-* Member – Rotaract Club of SKCT
-* Traffic Management Volunteer – UYIR Social Service Club
+**Quantum-Safe UAV Network Authentication with Cross-Domain Handover and Batch Authentication Using RLWE Cryptography**
+
+Status: Manuscript Prepared (2026)
+
+---
+
+# 🏅 Certifications
+
+- Microsoft Azure Fundamentals (AZ-900)
+- Fundamentals of Machine Learning
+- Generative AI
+- Cloud Computing (NPTEL)
+- Soft Skill Development (NPTEL Elite)
+- DSA Milestone Assessment
+
+---
+
+# 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/nithin2022
+- GitHub: https://github.com/NithinAstro32
+
+---
+⭐ Feel free to explore my repositories and connect with me!
